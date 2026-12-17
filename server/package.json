@@ -1,0 +1,9 @@
+{
+  "name": "p2p-transfer-server",
+  "type": "module",
+  "dependencies": {
+    "express": "^4.21.0",
+    "p2p-transfer": "file:..",
+    "ws": "^8.18.0"
+  }
+}
